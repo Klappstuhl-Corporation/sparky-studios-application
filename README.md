@@ -14,3 +14,10 @@ This plugin has **2 commands**:
 - This plugin is built with Brigadier commands, so there is no need to register the commands in the `plugin.yml` file,
   also the error handling is done automatically by Minecraft, so you don't need to worry about that.
 
+## Build
+
+Just run the following command to build the plugin:
+
+```bash
+./gradlew build
+```
