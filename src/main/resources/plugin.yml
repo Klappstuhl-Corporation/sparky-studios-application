@@ -1,0 +1,6 @@
+name: SparkyApplication
+author: Fedox
+api-version: 1.21
+version: 1.0.0
+main: ovh.fedox.sparky.SparkyApplication
+website: https://fedox.ovh
